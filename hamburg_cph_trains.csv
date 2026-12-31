@@ -3584,3 +3584,5 @@
 2026-12-31 12:40:22;31-12-2026;15:05:00;384;Scheduled;AA;KH;Railjet;10 cars (Nos. 1-263);EB + AFMPZ + AMPZ + BRMPZ + BBMPZ + BMPZ + BMPZ + BMPZ + BMPZ + BDMPZ
 2026-12-31 12:40:22;31-12-2026;17:02:30;395;Scheduled;KH;HMB;Talgo;17 cars (Nos. 1-25);EB + BPD + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPH + AP + APT + BPD + EB
 2026-12-31 12:40:22;31-12-2026;17:05:00;392;Scheduled;HMB;KH;Talgo;17 cars (Nos. 1-25);EB + BPD + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPH + AP + APT + BPD + EB
+2026-12-31 20:39:17;01-01-2027;11:02:30;391;Scheduled;KH;HMB;Talgo;17 cars (Nos. 1-25);EBX + BPD + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPH + AP + APT + BPD + EBX
+2026-12-31 20:39:17;01-01-2027;11:03:00;396;Scheduled;HMB;KH;Talgo;17 cars (Nos. 1-102);EBX + BPD + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPT + BP + BPH + AP + APT + APS + EBX
